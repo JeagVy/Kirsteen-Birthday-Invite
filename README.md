@@ -2,7 +2,7 @@
 
 Birthday invite website for Kirsteen Cate Villocino's 18th. Single-page static site deployed to Vercel.
 
-Built in collaboration with [Hermes](https://hermes-agent.nousresearch.com), an AI agent assistant by Nous Research. Part of my portfolio to show how I work with AI tools to build real projects end-to-end, from design decisions to deployment.
+Built in collaboration with [Hermes](https://hermes-agent.nousresearch.com).
 
 Live: https://kirsten-birthday-invite-loky6e0oh-kinguin.vercel.app
 
@@ -12,23 +12,23 @@ Live: https://kirsten-birthday-invite-loky6e0oh-kinguin.vercel.app
 
 ```
 Kirsten-Birthday-Invite/
-├── index.html      — full single-page site
-├── style.css       — all styles, mobile-first
+├── index.html      - full single-page site
+├── style.css       - all styles, mobile-first
 └── README.md
 ```
 
 ## Design decisions
 
-| Choice | Detail |
-| --- | --- |
-| Script font | Great Vibes (Google Fonts) — cursive for name and footer |
-| Display font | Cormorant Garamond (italic, light weights) — serif for section titles |
-| Body font | Lato 300 — clean and light |
+| Choice          | Detail                                                                                |
+| --------------- | ------------------------------------------------------------------------------------- |
+| Script font     | Great Vibes (Google Fonts) - cursive for name and footer                              |
+| Display font    | Cormorant Garamond (italic, light weights) - serif for section titles                 |
+| Body font       | Lato 300 - clean and light                                                            |
 | Petal animation | Canvas 2D API, 55 oval petals in palette colours with sine-wave sway, no dependencies |
-| Scroll reveal | IntersectionObserver with staggered CSS delay classes |
-| Layout | CSS Grid, 3-col on desktop, single-col on mobile |
-| Hero background | Layered radial CSS gradients and canvas layer — no image files needed |
-| Colour palette | Plum #843179, Amethyst #9966CC, Wisteria #C9A0DC, Mauve #C8A2C8 |
+| Scroll reveal   | IntersectionObserver with staggered CSS delay classes                                 |
+| Layout          | CSS Grid, 3-col on desktop, single-col on mobile                                      |
+| Hero background | Layered radial CSS gradients and canvas layer - no image files needed                 |
+| Colour palette  | Plum #843179, Amethyst #9966CC, Wisteria #C9A0DC, Mauve #C8A2C8                       |
 
 ## Party details
 
