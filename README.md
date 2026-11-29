@@ -1,50 +1,56 @@
-# Kirsten Cate — 18th Birthday Invite
+# Kirsteen Cate - 18th Birthday Invite
 
-Static single-page birthday invite website. Deployed to Vercel.
+Birthday invite website for Kirsteen Cate Villocino's 18th. Single-page static site deployed to Vercel.
 
-## 🗂 Files
+Built in collaboration with [Hermes](https://hermes-agent.nousresearch.com), an AI agent assistant by Nous Research. Part of my portfolio to show how I work with AI tools to build real projects end-to-end, from design decisions to deployment.
+
+Live: https://kirsten-birthday-invite-loky6e0oh-kinguin.vercel.app
+
+---
+
+## Files
 
 ```
 Kirsten-Birthday-Invite/
-├── index.html      ← Full single-page site
-├── style.css       ← All styles (mobile-first)
+├── index.html      — full single-page site
+├── style.css       — all styles, mobile-first
 └── README.md
 ```
 
-## 🎨 Design Decisions
+## Design decisions
 
 | Choice | Detail |
-|--------|--------|
-| **Script font** | Great Vibes (Google Fonts) — elegant cursive for name/footer |
-| **Display font** | Cormorant Garamond (italic, light weights) — romantic serif for titles |
-| **Body font** | Lato 300 — clean, light contrast |
-| **Petal animation** | Canvas 2D API, 55 oval petals in palette colours, sine-wave sway |
-| **Scroll reveal** | IntersectionObserver with staggered delay classes (no deps) |
-| **Layout** | CSS Grid for the 3-col details cards; single-column on mobile |
-| **Hero bg** | Radial CSS gradients + canvas layer — no image dependency |
-| **Colour swatches** | Dress Code section shows the purple palette as visual circles |
+| --- | --- |
+| Script font | Great Vibes (Google Fonts) — cursive for name and footer |
+| Display font | Cormorant Garamond (italic, light weights) — serif for section titles |
+| Body font | Lato 300 — clean and light |
+| Petal animation | Canvas 2D API, 55 oval petals in palette colours with sine-wave sway, no dependencies |
+| Scroll reveal | IntersectionObserver with staggered CSS delay classes |
+| Layout | CSS Grid, 3-col on desktop, single-col on mobile |
+| Hero background | Layered radial CSS gradients and canvas layer — no image files needed |
+| Colour palette | Plum #843179, Amethyst #9966CC, Wisteria #C9A0DC, Mauve #C8A2C8 |
 
-## 🔧 Before Deploying
+## Party details
 
-1. **Replace RSVP iframe src** — open `index.html`, find `GOOGLE_FORM_URL_PLACEHOLDER` (appears twice) and replace both with the real Google Form embed URL.
-2. **Verify venue address** — confirm `Mortimer Road, Acacia Ridge QLD 4110` is correct. Update the Google Maps link if needed.
-3. **RSVP deadline** — currently set to `10 January 2027`. Edit in the RSVP section if different.
+- Name: Kirsteen Cate Villocino, 18th Birthday
+- Date: Saturday, 23 January 2027
+- Time: 6:00 PM to 9:00 PM (arrive by 5:30 PM)
+- Venue: Acacia Ridge Community Hall, Mortimer Road, Acacia Ridge QLD 4110
+- Dress code: Formal or semi-formal, black or beige
 
-## 🚀 Deploy to Vercel
+## Deploying
+
+The site is purely static with no build step.
 
 ```bash
-# From project root
-npx vercel
-# or
 vercel --prod
 ```
 
-No build step — purely static. Set output directory to `.` (root) in Vercel settings.
+Set the output directory to `.` (root) in Vercel project settings.
 
-## 📋 Party Details
+## RSVP
 
-- **Name:** Kirsten Cate Villocino — 18th Birthday
-- **Date:** Saturday, 23 January 2027
-- **Time:** 5:30 PM – 9:00 PM
-- **Venue:** Acacia Ridge Community Hall
-- **Dress Code:** Formal, shades of purple. Arrive by 5:15 PM.
+The RSVP section embeds a Google Form. Responses are viewable at the edit URL below.
+
+- Guest link: https://docs.google.com/forms/d/1iYVKzG3toK-PET8SDfu7Lih_ji1RmObDk1JrMteTGoo/viewform
+- Edit/responses: https://docs.google.com/forms/d/1iYVKzG3toK-PET8SDfu7Lih_ji1RmObDk1JrMteTGoo/edit
