@@ -533,6 +533,16 @@ section {
   color: var(--text);
 }
 
+/* Silver swatch */
+.swatch--silver {
+  border-color: rgba(180,180,180,0.5);
+  box-shadow: 0 2px 10px rgba(150,150,150,0.25);
+}
+
+.swatch--silver .swatch-label {
+  color: var(--text);
+}
+
 /* ============================================================
    RSVP
    ============================================================ */
