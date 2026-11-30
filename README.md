@@ -4,7 +4,7 @@ Birthday invite website for Kirsteen Cate Villocino's 18th. Single-page static s
 
 Built in collaboration with [Hermes](https://hermes-agent.nousresearch.com).
 
-Live: https://kirsten-birthday-invite-loky6e0oh-kinguin.vercel.app
+Live: https://kirsteen-birthday-invite.vercel.app
 
 ---
 
